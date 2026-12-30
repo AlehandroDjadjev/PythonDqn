@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Training outputs and local model files
+output/
+runs/
+vastweights/
+backup*/
+*.pt
+*.pth
+*.ckpt
+*.mp4
+*.log
+
+# Local credentials
+*token*.txt
+credentials*
+*.pem
+*.key

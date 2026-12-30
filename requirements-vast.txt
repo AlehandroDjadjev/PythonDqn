@@ -1,0 +1,6 @@
+# Install into a CUDA-enabled PyTorch environment (e.g. the Vast.ai PyTorch image).
+# Keep the image's GPU-compatible torch installation instead of replacing it.
+gymnasium==1.4.0
+ale-py==0.12.1
+numpy>=1.26,<3
+opencv-python-headless>=4.8,<6
